@@ -4,7 +4,7 @@ const IClienteDAO = require('./IClienteDAO.js');
 
 const Cliente = require('../models/Cliente');
 
-const objCliente = require('../persistence/Cliente.js');
+const objCliente = require('../../persistence/Cliente.js');
  const objcliente = new objCliente();
 
 

@@ -3,10 +3,10 @@ const app = express();
 app.use(express.json());
 const config = require('./config.js');
 
-const ClienteRoutes = require('./routes/' + config.IClienteRoutes);
-const ProdutoRoutes = require('./routes/' + config.IProdutoRoutes);
-const PedidoRoutes = require('./routes/' + config.IPedidoRoutes);
-const ItemPedidoRoutes = require('./routes/' + config.IItemPedidoRoutes);
+const ClienteRoutes = require('./servicelayer/routes/' + config.IClienteRoutes);
+const ProdutoRoutes = require('./servicelayer/routes/' + config.IProdutoRoutes);
+const PedidoRoutes = require('./servicelayer/routes/' + config.IPedidoRoutes);
+const ItemPedidoRoutes = require('./servicelayer/routes/' + config.IItemPedidoRoutes);
 
 const clienteRoutes = new ClienteRoutes();
 clienteRoutes.post();

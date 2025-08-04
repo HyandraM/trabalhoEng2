@@ -4,7 +4,7 @@ const IProdutoDAO = require('./IProdutoDAO.js');
 
 const Produto = require('../models/Produto');
 
-const objProduto = require('../persistence/Produto.js');
+const objProduto = require('../../persistence/Produto.js');
 //const objProduto = new objProduto();
 
 class ProdutoDAO_Encap_Mongoose extends IProdutoDAO{

@@ -1,6 +1,6 @@
 const express = require('express');
 const IClienteRoutes = require('./IClienteRoutes.js');
-const ClienteController = require('../controllers/ClienteControllerEncap.js');
+const ClienteController = require('../../persistencelayer/controllers/ClienteControllerEncap.js');
 
 class ClienteRoutes extends IClienteRoutes {
   constructor() {

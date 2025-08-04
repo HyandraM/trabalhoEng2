@@ -1,7 +1,7 @@
 const IClienteController = require('./IClienteController.js');
 
-const config = require('../config.js');
-const ClienteDAO = require('../persistencelayer/dao/'+config.IClienteDAO);
+const config = require('../../config.js');
+const ClienteDAO = require('../dao/'+config.IClienteDAO);
 let clientedao = new ClienteDAO();
 
 class ClienteController extends IClienteController{

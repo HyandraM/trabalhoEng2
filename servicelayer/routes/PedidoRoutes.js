@@ -1,8 +1,8 @@
 const express = require('express');
 const IPedidoRoutes = require('./IPedidoRoutes.js');
 
-const config = require('../config.js');
-const PedidoController = require('../controllers/' + config.IPedidoController);
+const config = require('../../config.js');
+const PedidoController = require('../../persistencelayer/controllers/' + config.IPedidoController);
 
 class PedidoRoutes extends IPedidoRoutes {
   constructor() {

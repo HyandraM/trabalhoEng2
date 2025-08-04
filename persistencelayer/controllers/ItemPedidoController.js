@@ -1,7 +1,7 @@
 const IItemPedidoController = require('./IItemPedidoController.js');
 
-const config = require('../config.js');
-const ItemPedidoDAO = require('../persistencelayer/dao/'+config.IItemPedidoDAO);
+const config = require('../../config.js');
+const ItemPedidoDAO = require('../dao/'+config.IItemPedidoDAO);
 let itempedidodao = new ItemPedidoDAO();
 
 class ItemPedidoController extends IItemPedidoController{

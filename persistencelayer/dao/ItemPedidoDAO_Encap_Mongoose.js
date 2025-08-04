@@ -4,7 +4,7 @@ const IItemPedidoDAO = require('./IItemPedidoDAO.js');
 
 const ItemPedido = require('../models/ItemPedido.js');
 
-const objItemPedido = require('../persistence/ItemPedido.js');
+const objItemPedido = require('../../persistence/ItemPedido.js');
 const objitempedido = new objItemPedido();
 
 

@@ -1,7 +1,7 @@
 const express = require('express');
 const IItemPedidoRoutes = require('./IItemPedidoRoutes.js');
-const config = require('../config.js');
-const ItemPedidoController = require('../controllers/' + config.IItemPedidoController);
+const config = require('../../config.js');
+const ItemPedidoController = require('../../persistencelayer/controllers/' + config.IItemPedidoController);
 
 class ItemPedidoRoutes extends IItemPedidoRoutes {
   constructor() {

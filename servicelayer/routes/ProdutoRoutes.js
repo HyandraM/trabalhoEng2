@@ -4,8 +4,8 @@ const cors = require('cors');
 
 const IProdutoRoutes = require('./IprodutoRoutes.js');
 
-const config = require('../config.js');
-const ProdutoController = require('../controllers/' + config.IProdutoController);
+const config = require('../../config.js');
+const ProdutoController = require('../../persistencelayer/controllers/' + config.IProdutoController);
 
 class ProdutoRoutes extends IProdutoRoutes {
   constructor() {

@@ -1,7 +1,7 @@
 const IPedidoController = require('./IPedidoController.js');
 
-const config = require('../config.js');
-const PedidoDAO = require('../persistencelayer/dao/'+config.IPedidoDAO);
+const config = require('../../config.js');
+const PedidoDAO = require('../dao/'+config.IPedidoDAO);
 let pedidodao = new PedidoDAO();
 
 class PedidoController extends IPedidoController{

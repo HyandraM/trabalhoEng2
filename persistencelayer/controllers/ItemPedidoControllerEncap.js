@@ -1,7 +1,8 @@
 const IItemPedidoController = require('./IItemPedidoController.js');
-const ItemPedido = require('../persistencelayer/persistence/ItemPedido.js');
-const config = require('../config.js');
-const ItemPedidoDAO = require('../persistencelayer/dao/' + config.IItemPedidoDAO);
+const ItemPedido = require('../../persistence/ItemPedido.js');
+const config = require('../../config.js');
+const ItemPedidoDAO = require('../dao/' + config.IItemPedidoDAO);
+const ItemPedidoDTO = require('../../servicelayer/dto/ItemPedidoDTO.js'); 
 
 const itemPedidoDAO = new ItemPedidoDAO();
 
@@ -13,8 +14,7 @@ class ItemPedidoControllerEncap extends IItemPedidoController {
   async store(req, res) {
     try {
       const itemPedido = new ItemPedido();
-
-      itemPedido.id = req.body.id;
+      
       itemPedido.quantidade = req.body.quantidade;
       itemPedido.precoUnitario = req.body.precoUnitario;
 
@@ -27,7 +27,9 @@ class ItemPedidoControllerEncap extends IItemPedidoController {
 
       const novoItem = await itemPedidoDAO.create(itemPedido);
 
-      return res.status(201).json(novoItem);
+      const itemPedidoDTO = new ItemPedidoDTO(novoItem);
+
+      return res.status(201).json(itemPedidoDTO); 
     } catch (error) {
       console.error('Erro ao criar item do pedido:', error);
       return res.status(500).json({ error: 'Erro ao criar item do pedido.' });

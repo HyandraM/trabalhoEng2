@@ -1,7 +1,7 @@
 const IProdutoController = require('./IProdutoController.js');
 
-const config = require('../config.js');
-const ProdutoDAO = require('../persistencelayer/dao/'+config.IProdutoDAO);
+const config = require('../../config.js');
+const ProdutoDAO = require('../dao/'+config.IProdutoDAO);
 let produtodao = new ProdutoDAO();
 
 class ProdutoController extends IProdutoController{
