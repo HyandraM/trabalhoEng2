@@ -2,7 +2,7 @@ const express = require('express');
 const bodyParser = require('body-parser');
 const cors = require('cors');
 
-const IProdutoRoutes = require('./IprodutoRoutes.js');
+const IProdutoRoutes = require('./IProdutoRoutes.js');
 
 const config = require('../../config.js');
 const ProdutoController = require('../../persistencelayer/controllers/' + config.IProdutoController);
